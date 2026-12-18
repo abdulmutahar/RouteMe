@@ -21,7 +21,6 @@
 
 RouteMe is designed around private university communities. Each university is configured with up to **three community slots**. Access requires an invitation code, a community password, and administrator approval.
 
-> **Repository note:** This repository is the public project and APK distribution page. Do not commit API keys, credentials, signing keys, private backend configuration, or other secrets. Confirm which source files are intended for public release before adding application source code.
 
 ## Contents
 
