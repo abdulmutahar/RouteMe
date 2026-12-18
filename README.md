@@ -169,7 +169,6 @@ Only install APKs from a source you trust. Android may require you to allow inst
 
 - Minimum Android version: **[Add verified minimum version]**
 - Tested devices: **[Add verified devices]**
-- Web deployment URL: **[Add only if a public web deployment exists]**
 
 Do not assume compatibility until it has been tested and confirmed.
 
